@@ -229,8 +229,9 @@ header.top .pill{display:none}
 <script>
 (function(){
 "use strict";
-document.querySelectorAll('img[data-img]').forEach(function(im){var k=im.getAttribute('data-img');if(window.IMGS&&IMGS[k])im.src=IMGS[k]});
-var lg=document.getElementById('lg');if(lg&&window.LOGO)lg.src=LOGO;
+var _IMGS=(typeof IMGS!=='undefined')?IMGS:window.IMGS,_LOGO=(typeof LOGO!=='undefined')?LOGO:window.LOGO;
+document.querySelectorAll('img[data-img]').forEach(function(im){var k=im.getAttribute('data-img');if(_IMGS&&_IMGS[k])im.src=_IMGS[k]});
+var lg=document.getElementById('lg');if(lg&&_LOGO)lg.src=_LOGO;
 var SVCS=[{id:'corte',n:'Corte',d:'Do clássico ao moderno, acabamento na régua.',p:50,m:45},{id:'barba',n:'Barba',d:'Modelagem e cuidado com a pele.',p:40,m:30},{id:'combo',n:'Corte + Barba',d:'O pacote completo WRS.',p:85,m:60},{id:'kids',n:'Corte Kids',d:'Espaço Kids com diversão para os pequenos.',p:45,m:40},{id:'barboterapia',n:'Barboterapia',d:'Toalha quente, navalha e relaxamento.',p:60,m:45},{id:'sobrancelha',n:'Sobrancelha',d:'Alinhamento e acabamento.',p:20,m:15}];
 var BARB=[{id:'any',n:'Sem preferência',d:'Primeiro barbeiro livre'},{id:'b1',n:'Barbeiro 01',d:'Equipe WRS'},{id:'b2',n:'Barbeiro 02',d:'Equipe WRS'},{id:'b3',n:'Barbeiro 03',d:'Equipe WRS'}];
 document.getElementById('svclist').innerHTML=SVCS.map(function(s,i){return '<li class="row-s" data-svc="'+s.id+'"><span class="n">0'+(i+1)+'</span><h3>'+s.n+'</h3><p>'+s.d+'</p><span class="pr">R$ '+s.p+'</span></li>'}).join('');
