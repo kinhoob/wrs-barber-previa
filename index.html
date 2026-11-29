@@ -115,24 +115,6 @@ h2{font-family:var(--fh);font-size:clamp(2.4rem,7vw,5.4rem);line-height:1;text-t
 .sum b{color:var(--acc)}
 .done-card{text-align:center;padding:2rem 0}
 .done-card .ok{font-family:var(--fh);font-size:clamp(2rem,6vw,3.6rem);color:var(--acc);text-transform:uppercase}
-.pn-card{background:#100d07;border:1px solid var(--acc2);border-radius:1.4rem;padding:2.4rem}
-.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1rem;margin-bottom:2.2rem}
-.kpi{border:1px solid var(--acc2);border-radius:1rem;padding:1.3rem 1.2rem;background:var(--alt)}
-.kpi .kl{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--acc)}
-.kpi .kv{font-family:var(--fh);font-size:2rem;margin-top:.35rem}
-.kpi .ks{font-size:.78rem;opacity:.65}
-.chart{display:flex;align-items:flex-end;gap:.7rem;height:170px;border-bottom:1px solid var(--acc2);padding-top:1rem}
-.chart .bcol{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:.5rem;height:100%}
-.chart .bar2{width:100%;max-width:52px;background:linear-gradient(180deg,var(--acc),var(--acc2));border-radius:.4rem .4rem 0 0;min-height:3px}
-.chart .bl{font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;opacity:.7}
-.bars{display:grid;gap:.9rem;margin-top:.4rem}
-.brow{display:grid;grid-template-columns:130px 1fr auto;gap:1rem;align-items:center;font-size:.9rem}
-.brow .tr{height:12px;background:var(--alt);border:1px solid var(--acc2);border-radius:99px;overflow:hidden}
-.brow .tf{height:100%;background:var(--acc);border-radius:99px;transform-origin:0 50%}
-.aglist{display:grid;gap:.7rem;margin-top:.6rem}
-.agit{display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;border:1px solid var(--acc2);border-radius:.9rem;padding:.85rem 1.1rem;font-size:.9rem;background:var(--alt)}
-.agit .tm{font-family:var(--fh);color:var(--acc);font-size:1rem;white-space:nowrap}
-.agit .pr2{font-family:var(--fh);white-space:nowrap}
 .badge{display:inline-block;background:var(--acc);color:var(--on);font-size:.64rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;border-radius:99px;padding:.32rem .9rem;margin-left:.8rem;vertical-align:middle}
 .pn-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:2.4rem;margin-top:2.2rem}
 .gl{overflow:hidden}
@@ -172,8 +154,8 @@ header.top .pill{display:none}
 </style></head><body>
 <div class="grain"></div><div class="prog"></div><div class="cur" id="cur">Ver</div>
 <div class="ld" id="ld"><div class="nm" aria-hidden="true"><i>W</i><i>R</i><i>S</i></div><div class="ct" id="ct">00%</div><div class="bar" id="bar"></div></div>
-<div class="demo"><b>Proposta comercial demonstrativa.</b> Este não é o site oficial da WRS Barbershop. Agendamentos, planos e faturamento são demonstração com dados fictícios.</div>
-<header class="top" id="hd"><a class="logo" href="#top"><img id="lg" alt="WRS">WRS Barbershop</a><nav id="m"><a href="#servicos">Serviços</a><a href="#planos">Planos</a><a href="#agendar">Agendar</a><a href="#galeria">Galeria</a><a href="#local">Local</a><a href="#painel">Painel</a></nav><a class="pill" href="https://wa.me/5581988681276?text=Fala%21%20Vi%20o%20site%20da%20barbearia%20e%20queria%20marcar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Agendar no WhatsApp ↗</a><button class="burger" aria-label="Menu" id="bg">☰</button></header>
+<div class="demo"><b>Proposta comercial demonstrativa.</b> Este não é o site oficial da WRS Barbershop. Agendamentos e horários são demonstração.</div>
+<header class="top" id="hd"><a class="logo" href="#top"><img id="lg" alt="WRS">WRS Barbershop</a><nav id="m"><a href="#servicos">Serviços</a><a href="#planos">Planos</a><a href="#agendar">Agendar</a><a href="#galeria">Galeria</a><a href="#local">Local</a></nav><a class="pill" href="https://wa.me/5581988681276?text=Fala%21%20Vi%20o%20site%20da%20barbearia%20e%20queria%20marcar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Agendar no WhatsApp ↗</a><button class="burger" aria-label="Menu" id="bg">☰</button></header>
 <main>
 <div class="hero" id="top">
 <div class="tags"><span class="tg">Barbearia por assinatura</span><span class="tg">Boa Viagem</span><span class="tg">Nota 5,0</span><span class="tg">Espaço Kids</span><span class="tg">Hora marcada</span></div>
@@ -194,21 +176,7 @@ header.top .pill{display:none}
 <div id="bkbody"></div>
 </div>
 <p class="note">Demonstração: horários e vagas são fictícios e ficam salvos apenas neste navegador. Na versão final, a agenda é real e integrada.</p></section>
-<section class="pn" id="painel"><div class="hd"><div><div class="lab">Área do proprietário</div><h2>Faturamento<br>da barbearia</h2></div><span class="badge">Demonstração</span></div>
-<div class="pn-card">
-<div class="kpis">
-<div class="kpi"><div class="kl">Faturamento hoje</div><div class="kv" id="k-hoje">—</div><div class="ks" id="k-hoje-n"></div></div>
-<div class="kpi"><div class="kl">Esta semana</div><div class="kv" id="k-sem">—</div><div class="ks" id="k-sem-n"></div></div>
-<div class="kpi"><div class="kl">Este mês</div><div class="kv" id="k-mes">—</div><div class="ks" id="k-mes-n"></div></div>
-<div class="kpi"><div class="kl">Ticket médio</div><div class="kv" id="k-tm">—</div><div class="ks">por atendimento</div></div>
-</div>
-<div class="pn-grid">
-<div><h3 style="font-family:var(--fh);text-transform:uppercase;margin-bottom:1rem">Últimos 7 dias</h3><div class="chart" id="chart"></div>
-<h3 style="font-family:var(--fh);text-transform:uppercase;margin:2rem 0 .8rem">Por barbeiro (mês)</h3><div class="bars" id="bars"></div></div>
-<div><h3 style="font-family:var(--fh);text-transform:uppercase;margin-bottom:1rem">Próximos horários</h3><div class="aglist" id="aglist"></div></div>
-</div>
-<p class="note">Dados fictícios de demonstração, gerados no seu navegador. Os agendamentos feitos nesta página entram aqui automaticamente.</p>
-</div></section>
+
 <section class="gl" id="galeria"><div class="hd"><div class="lab">Galeria</div><h2>Um olhar<br>sobre o espaço</h2></div><div class="hz" id="hz">
 <figure class="card"><div class="fr"><img data-img="6" alt="Ambiente" loading="lazy"></div><figcaption><span>Ambiente</span><span>01</span></figcaption></figure>
 <figure class="card"><div class="fr"><img data-img="2" alt="Equipe" loading="lazy"></div><figcaption><span>Equipe</span><span>02</span></figcaption></figure>
@@ -220,7 +188,7 @@ header.top .pill{display:none}
 <section class="lc" id="local"><div class="lab">Localização</div><h2>Venha nos visitar</h2><div class="gr"><div><address>R. Barão de Souza Leão, 335 - Loja 7<br>Boa Viagem, Recife - PE</address><ul class='hours'><li><span>Segunda a sexta</span><b>9h às 19h</b></li><li><span>Sábado</span><b>9h às 18h</b></li><li><span>Domingo</span><b>Fechado</b></li></ul><p style="margin-top:1.4rem">WhatsApp: <b>(81) 98868-1276</b></p><p style="margin-top:.4rem">Instagram: <b>@wrs.barbershop</b></p></div><iframe title="Mapa" loading="lazy" src="https://maps.google.com/maps?q=WRS%20Barber%20Shop%20R.%20Bar%C3%A3o%20de%20Souza%20Le%C3%A3o%2C%20335%20-%20Boa%20Viagem%2C%20Recife%20-%20PE&output=embed"></iframe></div></section>
 <section class="fin"><div class="lab">WRS Barbershop</div><h2 class="big" id="fh"><span class="ln"><span>Seu estilo</span></span><span class="ln"><span class='sh'>merece WRS.</span></span></h2><div class="cta"><a class="btn mg" href="#agendar"><span>Agendar horário</span></a></div></section>
 </main>
-<footer><span>© WRS Barbershop. Layout de proposta comercial demonstrativa, não é o site oficial da empresa.</span><span>Fotos reais do Instagram @wrs.barbershop. Agenda, planos e faturamento: dados fictícios de demonstração.</span></footer>
+<footer><span>© WRS Barbershop. Layout de proposta comercial demonstrativa, não é o site oficial da empresa.</span><span>Fotos reais do Instagram @wrs.barbershop. Agenda demonstrativa, com horários fictícios.</span></footer>
 <a class="waf" href="https://wa.me/5581988681276?text=Fala%21%20Vi%20o%20site%20da%20barbearia%20e%20queria%20marcar%20um%20hor%C3%A1rio." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.4l.9 2.1c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7.2.3.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.7.3.2.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.4 0 .1 0 .7-.2 1.3z"/></svg></a>
 <script src="images.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
@@ -279,7 +247,7 @@ if(ph.replace(/\D/g,'').length<10){fm.textContent='Informe um WhatsApp com DDD.'
 if(!/^[^\s@<>"]+@[^\s@<>"]+\.[^\s@<>"]{2,}$/.test(em)){fm.textContent='Informe um e-mail válido.';return}
 var go=document.getElementById('go');go.disabled=true;go.firstChild.textContent='Enviando...';
 var bk={id:'u'+Date.now(),svc:state.svc,price:s.p,barber:state.barber,date:state.date,time:state.time,name:nm,phone:ph,email:em,demo:false};
-bookings.push(bk);save(bookings);renderPanel();
+bookings.push(bk);save(bookings);
 var payload={id:bk.id,svc:s.n,barber:b.n,date:state.date,time:state.time,dur:s.m,price:s.p,name:nm,phone:ph,email:em};
 var send=WRS_ENDPOINT?fetch(WRS_ENDPOINT,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload)}).then(function(r){return r.json()}):Promise.resolve({ok:false,error:'off'});
 send.then(function(r){return r&&r.ok?'ok':'fail'},function(){return 'fail'}).then(function(st){
@@ -292,23 +260,8 @@ if(window.gsap)gsap.from(body.children,{y:24,opacity:0,duration:.6,ease:'expo.ou
 render();
 document.querySelectorAll('.row-s').forEach(function(r){r.addEventListener('click',function(){state.svc=r.dataset.svc;state.step=2;render();var t=document.getElementById('agendar');if(window.__scrollTo)__scrollTo(t);else t.scrollIntoView({behavior:'smooth'})})});
 /* ---------- owner panel ---------- */
-function renderPanel(){var t=new Date();var tIso=iso(t);
-var wk=new Date(t);wk.setDate(wk.getDate()-6);var mo=tIso.slice(0,7);
-var sum=function(f){return bookings.filter(f).reduce(function(a,b){return a+b.price},0)};
-var cnt=function(f){return bookings.filter(f).length};
-var hoje=sum(function(b){return b.date===tIso}),sem=sum(function(b){return b.date>=iso(wk)}),mes=sum(function(b){return b.date.slice(0,7)===mo});
-document.getElementById('k-hoje').textContent=bRL(hoje);document.getElementById('k-hoje-n').textContent=cnt(function(b){return b.date===tIso})+' atendimentos';
-document.getElementById('k-sem').textContent=bRL(sem);document.getElementById('k-sem-n').textContent=cnt(function(b){return b.date>=iso(wk)})+' atendimentos';
-document.getElementById('k-mes').textContent=bRL(mes);document.getElementById('k-mes-n').textContent=cnt(function(b){return b.date.slice(0,7)===mo})+' atendimentos';
-var nm=cnt(function(b){return b.date.slice(0,7)===mo});document.getElementById('k-tm').textContent=bRL(nm?Math.round(mes/nm):0);
-var DOW=['Dom','Seg','Ter','Qua','Qui','Sex','Sáb'];var days=[];for(var i=6;i>=0;i--){var d=new Date(t);d.setDate(d.getDate()-i);days.push(d)}
-var vals=days.map(function(d){var di=iso(d);return sum(function(b){return b.date===di})});var mx=Math.max.apply(null,vals.concat([1]));
-document.getElementById('chart').innerHTML=days.map(function(d,i){return '<div class="bcol"><div class="bar2" style="height:'+Math.max(3,Math.round(vals[i]/mx*100))+'%"></div><div class="bl">'+DOW[d.getDay()]+' '+d.getDate()+'</div></div>'}).join('');
-var per=BARB.slice(1).map(function(b){return {n:b.n,v:sum(function(x){return x.barber===b.id&&x.date.slice(0,7)===mo})}});var mx2=Math.max.apply(null,per.map(function(x){return x.v}).concat([1]));
-document.getElementById('bars').innerHTML=per.map(function(x){return '<div class="brow"><span>'+x.n+'</span><div class="tr"><div class="tf" style="width:'+Math.round(x.v/mx2*100)+'%"></div></div><b>'+bRL(x.v)+'</b></div>'}).join('');
-var up=bookings.filter(function(b){return b.date>=tIso}).sort(function(a,b){return (a.date+a.time).localeCompare(b.date+b.time)}).slice(0,6);
-document.getElementById('aglist').innerHTML=up.length?up.map(function(b){var s=svcOf(b.svc);return '<div class="agit"><span class="tm">'+b.date.split('-').reverse().join('/').slice(0,5)+' · '+b.time+'</span><span>'+s.n+' · '+barbOf(b.barber).n+(b.demo?'':' · <b>'+b.name+'</b>')+'</span><span class="pr2">R$ '+b.price+'</span></div>'}).join(''):'<p class="note">Nenhum horário futuro.</p>'}
-renderPanel();
+
+
 })();
 </script>
 <script>
@@ -352,10 +305,10 @@ gsap.ticker.add(function(){var w1=r1.scrollWidth/3,w2=r2.scrollWidth/3;x1-=1.4+M
 gsap.utils.toArray('.row-s').forEach(function(r){gsap.from(r.children,{yPercent:60,opacity:0,duration:1.1,stagger:.08,ease:'expo.out',scrollTrigger:{trigger:r,start:'top 88%'}})});
 gsap.utils.toArray('.plan').forEach(function(p,i){gsap.from(p,{y:80,opacity:0,rotate:i%2?2:-2,duration:1.2,delay:i*.1,ease:'expo.out',scrollTrigger:{trigger:'.plans',start:'top 85%'}})});
 gsap.from('.bk',{y:90,opacity:0,duration:1.3,ease:'expo.out',scrollTrigger:{trigger:'.bk',start:'top 88%'}});
-gsap.from('.pn-card',{y:90,opacity:0,duration:1.3,ease:'expo.out',scrollTrigger:{trigger:'.pn-card',start:'top 88%'}});
-gsap.from('.chart .bar2',{scaleY:0,transformOrigin:'50% 100%',duration:1.2,stagger:.08,ease:'expo.out',scrollTrigger:{trigger:'.chart',start:'top 90%'}});
-gsap.from('.brow .tf',{scaleX:0,duration:1.2,stagger:.12,ease:'expo.out',scrollTrigger:{trigger:'.bars',start:'top 90%'}});
-gsap.utils.toArray('.sv h2,.pl h2,.ag h2,.pn h2,.gl h2,.hw h2,.lc h2').forEach(function(h){gsap.from(h,{yPercent:40,opacity:0,duration:1.2,ease:'expo.out',scrollTrigger:{trigger:h,start:'top 88%'}})});
+
+
+
+gsap.utils.toArray('.sv h2,.pl h2,.ag h2,.gl h2,.hw h2,.lc h2').forEach(function(h){gsap.from(h,{yPercent:40,opacity:0,duration:1.2,ease:'expo.out',scrollTrigger:{trigger:h,start:'top 88%'}})});
 var mm=gsap.matchMedia();
 mm.add('(min-width:861px)',function(){var hz=document.getElementById('hz');
 var tw=gsap.to(hz,{x:function(){return -(hz.scrollWidth-window.innerWidth)},ease:'none',scrollTrigger:{trigger:'.gl',start:'top top',end:function(){return '+='+(hz.scrollWidth-window.innerWidth)},pin:true,scrub:.8,invalidateOnRefresh:true,anticipatePin:1}});
